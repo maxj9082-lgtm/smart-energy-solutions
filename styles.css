@@ -132,3 +132,34 @@ footer{padding:25px 7.2% 15px}
 .consult>div{isolation:isolate}
 .consult>div:before{content:'';position:absolute;z-index:-1;left:-10vw;top:-32px;bottom:-32px;width:calc(100% + 10vw);background:linear-gradient(90deg,#06283a22,#06283a55),url('assets/section-home.webp') center/cover no-repeat;opacity:.68;border-radius:0 18px 18px 0}
 @media(max-width:760px){.network-art{height:auto;aspect-ratio:3/1}.consult>div:before{left:-6vw;top:-22px;bottom:-22px;width:calc(100% + 12vw);opacity:.28}}
+
+/* Image framing correction: give the first two photos enough room to read clearly */
+.hero{min-height:0;align-items:center}
+.hero-photo{
+  width:100%;
+  height:auto;
+  min-height:0;
+  aspect-ratio:16 / 9;
+  background-size:cover;
+  background-position:center center;
+}
+.intro-photo{
+  width:100%;
+  height:auto;
+  min-height:0;
+  aspect-ratio:3 / 2;
+  background-size:cover;
+  background-position:center center;
+}
+@media(min-width:1200px){
+  .hero{padding-top:34px;padding-bottom:34px}
+  .hero-photo{max-height:360px}
+}
+@media(min-width:761px) and (max-width:1199px){
+  .hero-photo{aspect-ratio:3 / 2}
+  .intro-photo{aspect-ratio:3 / 2}
+}
+@media(max-width:760px){
+  .hero-photo{aspect-ratio:16 / 9;height:auto;max-height:none}
+  .intro-photo{aspect-ratio:3 / 2;height:auto;max-height:none}
+}
