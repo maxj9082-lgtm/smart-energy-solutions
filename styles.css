@@ -112,3 +112,14 @@ footer{padding:25px 7.2% 15px}
 @media(max-width:900px){.intro-grid{grid-template-columns:1fr 1fr}.state-panel{grid-column:1/-1}.vpp{grid-template-columns:1fr 1.2fr}.consult{grid-template-columns:1fr 1.4fr}}
 @media(max-width:760px){.site-header{height:72px}.hero{grid-template-columns:1fr;padding:35px 6%;gap:20px}.hero-photo{height:250px}.feature-band{grid-template-columns:1fr 1fr;padding:12px 5%}.intro-grid{grid-template-columns:1fr;padding:35px 6%}.intro-photo{height:230px}.state-panel{grid-column:auto}.benefits{padding:35px 6%}.steps{grid-template-columns:1fr}.vpp{grid-template-columns:1fr;padding:40px 6%}.network-art{height:260px}.consult{grid-template-columns:1fr;padding:40px 6%}.form-grid{grid-template-columns:1fr}.inquiry-form .wide{grid-column:auto}}
 @media(max-width:420px){.eco-callout{width:31%;padding:5px}.eco-callout b{font-size:8px}.eco-callout small{font-size:7px}.eco-home{left:36%;width:28%}.network-art{height:235px}}
+
+/* Availability selector matches the reference and remains accessible */
+.state-panel:after{display:none}
+.availability-controls{display:grid;grid-template-columns:1.25fr .8fr;gap:10px;margin-top:16px}
+.availability-controls select{min-width:0;padding:12px;border:1px solid #d3e1d7;border-radius:8px;background:#fff;color:#203c4b;font:700 10px 'DM Sans',Arial}
+.availability-btn{display:flex;align-items:center;justify-content:center;gap:12px;padding:11px 13px;border:1px solid #70c85b;border-radius:8px;background:linear-gradient(135deg,#eaffdf,#b9efa7);color:#164b2c;font-size:10px;font-weight:900;white-space:nowrap}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.intro-photo{background-color:#eaf2ec;background-image:linear-gradient(135deg,#dbe9df,#f7faf6)}
+.intro-photo:before{content:'';position:absolute;right:22%;top:18%;width:24%;height:64%;border-radius:16px;background:linear-gradient(110deg,#fff,#dce9e1 70%,#9eafa5);box-shadow:14px 18px 24px #09243a35;border:1px solid #c4d3c8}
+.intro-photo:after{content:'ϟ';display:grid;place-items:center;position:absolute;right:31%;top:39%;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#a8f27b,#4bbd57);color:white;font-size:27px;box-shadow:0 6px 14px #287c4433}
+@media(max-width:760px){.availability-controls{grid-template-columns:1fr}.intro-photo:before{right:27%;width:28%}.intro-photo:after{right:37%}}
