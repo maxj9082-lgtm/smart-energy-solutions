@@ -123,3 +123,12 @@ footer{padding:25px 7.2% 15px}
 .intro-photo:before{content:'';position:absolute;right:22%;top:18%;width:24%;height:64%;border-radius:16px;background:linear-gradient(110deg,#fff,#dce9e1 70%,#9eafa5);box-shadow:14px 18px 24px #09243a35;border:1px solid #c4d3c8}
 .intro-photo:after{content:'ϟ';display:grid;place-items:center;position:absolute;right:31%;top:39%;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#a8f27b,#4bbd57);color:white;font-size:27px;box-shadow:0 6px 14px #287c4433}
 @media(max-width:760px){.availability-controls{grid-template-columns:1fr}.intro-photo:before{right:27%;width:28%}.intro-photo:after{right:37%}}
+
+/* Three distinct photographic/illustrative assets for the reference design */
+.intro-photo{background-image:url('assets/battery-garage.webp');background-size:cover;background-position:center}
+.intro-photo:before,.intro-photo:after{display:none}
+.network-art{background:url('assets/energy-ecosystem.webp') center center/contain no-repeat;background-color:#fff}
+.network-art:before,.network-art:after,.network-art .eco-lines,.network-art .eco-home,.network-art .eco-callout{display:none}
+.consult>div{isolation:isolate}
+.consult>div:before{content:'';position:absolute;z-index:-1;left:-10vw;top:-32px;bottom:-32px;width:calc(100% + 10vw);background:linear-gradient(90deg,#06283a22,#06283a55),url('assets/section-home.webp') center/cover no-repeat;opacity:.68;border-radius:0 18px 18px 0}
+@media(max-width:760px){.network-art{height:auto;aspect-ratio:3/1}.consult>div:before{left:-6vw;top:-22px;bottom:-22px;width:calc(100% + 12vw);opacity:.28}}
