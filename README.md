@@ -1,16 +1,20 @@
 # Smart Energy Solutions website
 
-Static responsive site built with HTML, CSS and vanilla JavaScript.
+Responsive static website built with HTML, CSS and vanilla JavaScript.
 
-## Publish with GitHub Pages
-1. Keep all files in the repository root (including the assets folder).
-2. Open repository Settings → Pages.
-3. Select Deploy from a branch, branch main, folder /(root), then Save.
+## Deployment
 
-## Before launch
+This repository deploys to GitHub Pages using the workflow in `.github/workflows/pages.yml`.
+
+- Live site: https://maxj9082-lgtm.github.io/smart-energy-solutions/
+- Repository: https://github.com/maxj9082-lgtm/smart-energy-solutions
+- Deployment source: GitHub Actions (repository Settings → Pages)
+
+## Before public launch
+
 - Confirm program rates, savings claims, equipment, fees, deposits, agreement lengths, eligibility and service territories with the authorized program operator.
-- Add approved partner disclosures, privacy policy and contact details.
-- Connect the demo eligibility form to an approved secure enrollment service. The current form does not send or store submissions.
-- Replace this notice with approved legal terms.
+- Add approved partner disclosures, business contact details, privacy policy and applicable legal terms.
+- Connect the demo inquiry form to an approved secure service. The current form validates a ZIP code locally but does not transmit or store submissions.
+- Confirm all claims, service areas and program wording are approved for this separate Smart Energy Solutions brand.
 
-Original wording and generic CSS illustration. Not an official Energywell website.
+The website uses original generic copy and a locally hosted hero image. It is not presented as an official Energywell website.
