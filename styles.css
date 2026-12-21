@@ -225,3 +225,18 @@ footer{padding-inline:max(6%,calc((100% - var(--content))/2))}
  .network-art{aspect-ratio:1.7/1;min-height:135px}
  .consult h2{font-size:29px}.faq summary{gap:16px;font-size:13px}
 }
+
+/* Expanded How It Works guide */
+.how-detail{max-width:1040px;margin:36px auto 0;padding:30px 34px;background:#fff;border:1px solid #e0ebe2;border-radius:18px;box-shadow:0 16px 38px #123a500b;text-align:left}
+.how-detail-intro{max-width:700px;margin:0 auto 24px;text-align:center}
+.how-detail-intro h3{font:800 clamp(22px,2.3vw,30px)/1.2 Manrope;color:var(--ink);letter-spacing:-.035em;margin:0 0 9px}
+.how-detail-intro>p:last-child{font-size:12px;color:var(--muted);line-height:1.65;margin:0}
+.how-timeline{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.how-timeline article{display:grid;grid-template-columns:42px 1fr;gap:13px;padding:19px;border:1px solid #e3eee4;border-radius:12px;background:linear-gradient(145deg,#fff,#fbfefb)}
+.detail-number{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,#e6f8dd,#c5efb3);color:#278547;font:800 14px Manrope}
+.how-timeline h4{font:800 14px/1.35 Manrope;color:#15364a;margin:1px 0 7px}
+.how-timeline p{font-size:11px;line-height:1.6;color:#647985;margin:0 0 8px}
+.how-timeline ul{padding-left:16px;margin:0}
+.how-timeline li{font-size:10px;line-height:1.55;color:#526a73;margin:3px 0}
+.how-note{margin:18px 0 0;padding:13px 15px;border-left:3px solid #75c85a;border-radius:0 8px 8px 0;background:#f3f9f1;color:#5b7077;font-size:10px;line-height:1.6}
+@media(max-width:760px){.how-detail{margin-top:24px;padding:22px 17px}.how-timeline{grid-template-columns:1fr}.how-timeline article{padding:15px}}
