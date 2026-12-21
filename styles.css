@@ -294,3 +294,11 @@ footer> .footer-bottom>small{border:0;padding:0}
 .info-footer{display:flex;justify-content:space-between;gap:20px;padding:22px max(6%,calc((100% - 850px)/2));background:#061c30;color:#d5e3e2}
 .info-footer a{font-size:12px;font-weight:800}.info-footer small{font-size:10px;color:#a9bec0}
 @media(max-width:600px){.info-main{padding:42px 6% 55px}.info-page .site-header{padding:0 5%}.info-footer{flex-direction:column;padding:20px 6%}}
+
+
+/* Official Library logo */
+.brand-image{display:block;width:auto;height:54px;max-width:180px;object-fit:contain;object-position:left center}
+.site-header .brand{display:flex;align-items:center;min-width:0}
+footer .brand-image{height:58px}
+.info-page .brand-image{height:54px}
+@media(max-width:760px){.brand-image{height:46px;max-width:155px}footer .brand-image{height:52px}}
