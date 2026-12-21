@@ -374,3 +374,13 @@ footer .brand-image{height:58px}
 .legal{color:#d5e0e3 !important;font-weight:500}
 .footer-top p,footer > small{color:#e0e9eb !important}
 .how-note{background:#edf6e9;color:#263f4a !important}
+
+
+/* Use the exact Facebook logo mark throughout the site */
+.brand-image{width:54px;height:54px;max-width:54px;object-fit:contain;object-position:center}
+.brand-name{display:block;color:#092b56;font:800 15px/1.08 Manrope,Arial,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.brand-name b{display:block;color:#278b43;font:800 13px/1.15 Manrope,Arial,sans-serif;letter-spacing:.01em;margin-top:3px}
+footer .brand-name{color:#fff}
+footer .brand-name b{color:#8fe46b}
+.info-page .brand-image{width:54px;height:54px;max-width:54px}
+@media(max-width:760px){.brand-image{width:46px;height:46px;max-width:46px}.brand-name{font-size:13px}.brand-name b{font-size:12px}}
