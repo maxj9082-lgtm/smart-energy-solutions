@@ -343,3 +343,34 @@ footer .brand-image{height:58px}
  .solution-cards li,.solutions-disclaimer,.service-detail>div:first-child>p:last-child,
  .service-state-grid p,.service-caveat{font-size:13px;line-height:1.65}
 }
+
+/* Stronger supporting-copy contrast */
+.feature-band p,
+.intro-copy > p:not(.eyebrow),
+.state-panel > p:not(.eyebrow),
+.section-heading > p:last-child,
+.steps p,
+.vpp p:not(.eyebrow),
+.faq details p,
+.how-detail-intro > p:last-child,
+.how-timeline p,
+.how-timeline li,
+.how-note,
+.solution-cards p,
+.solution-cards li,
+.solutions-disclaimer,
+.service-detail > div:first-child > p:last-child,
+.service-state-grid p,
+.service-caveat,
+.info-main section p,
+.info-lead{
+ color:#263f4a !important;
+ font-weight:500;
+}
+.consult > div > p:not(.eyebrow){
+ color:#e4edf0 !important;
+ font-weight:500;
+}
+.legal{color:#d5e0e3 !important;font-weight:500}
+.footer-top p,footer > small{color:#e0e9eb !important}
+.how-note{background:#edf6e9;color:#263f4a !important}
