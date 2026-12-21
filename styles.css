@@ -302,3 +302,44 @@ footer> .footer-bottom>small{border:0;padding:0}
 footer .brand-image{height:58px}
 .info-page .brand-image{height:54px}
 @media(max-width:760px){.brand-image{height:46px;max-width:155px}footer .brand-image{height:52px}}
+
+
+/* Readability pass: improve contrast and legibility of supporting statements */
+:root{--muted:#465f6b}
+.feature-band p,
+.intro-copy>p:not(.eyebrow),
+.state-panel>p:not(.eyebrow),
+.section-heading>p:last-child,
+.steps p,
+.vpp p:not(.eyebrow),
+.consult>div>p:not(.eyebrow),
+.faq details p,
+.how-detail-intro>p:last-child,
+.how-timeline p,
+.how-timeline li,
+.how-note,
+.solution-cards p,
+.solution-cards li,
+.solutions-disclaimer,
+.service-detail>div:first-child>p:last-child,
+.service-state-grid p,
+.service-caveat{
+ color:#405965;
+ font-size:clamp(12px,1.05vw,14px);
+ line-height:1.7;
+}
+.hero-points small{color:#e0ebee;font-size:11px}
+.legal{color:#c0d0d5;font-size:11px;line-height:1.75}
+.footer-top p,footer>small{color:#d0dcdf}
+.image-caption{color:#104b30}
+.eyebrow{color:#287b3d}
+.hero .eyebrow{color:#c7f5a5}
+.how-timeline h4,.solution-cards h3,.service-state-grid h3{color:#102f43}
+@media(max-width:760px){
+ .feature-band p,.intro-copy>p:not(.eyebrow),.state-panel>p:not(.eyebrow),
+ .section-heading>p:last-child,.steps p,.vpp p:not(.eyebrow),
+ .consult>div>p:not(.eyebrow),.faq details p,.how-detail-intro>p:last-child,
+ .how-timeline p,.how-timeline li,.how-note,.solution-cards p,
+ .solution-cards li,.solutions-disclaimer,.service-detail>div:first-child>p:last-child,
+ .service-state-grid p,.service-caveat{font-size:13px;line-height:1.65}
+}
