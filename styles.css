@@ -163,3 +163,65 @@ footer{padding:25px 7.2% 15px}
   .hero-photo{aspect-ratio:16 / 9;height:auto;max-height:none}
   .intro-photo{aspect-ratio:3 / 2;height:auto;max-height:none}
 }
+
+/* Final layout refinement: consistent widths, rhythm and responsive balance */
+:root{--content:1240px}
+.site-header{padding-inline:max(5.5%,calc((100% - var(--content))/2))}
+.hero{padding-inline:max(6.5%,calc((100% - var(--content))/2));grid-template-columns:minmax(310px,.88fr) minmax(0,1.12fr);gap:clamp(26px,4vw,58px)}
+.hero-copy{max-width:510px}
+.hero-photo{aspect-ratio:16/9;max-height:350px;min-height:0}
+.feature-band{padding-inline:max(5.5%,calc((100% - var(--content))/2))}
+.feature-band article{min-width:0}
+.intro-grid{max-width:1440px;margin:0 auto;padding:46px max(5.5%,calc((100% - var(--content))/2));grid-template-columns:minmax(0,1.05fr) minmax(0,.98fr) minmax(280px,1.12fr);gap:clamp(18px,2.2vw,32px)}
+.intro-photo{aspect-ratio:3/2;height:auto;min-height:0;align-self:center}
+.intro-copy,.state-panel{min-width:0}
+.availability-controls{grid-template-columns:minmax(0,1.15fr) minmax(130px,.85fr)}
+.availability-btn{transition:transform .2s ease,box-shadow .2s ease}
+.availability-btn:hover,.availability-btn.is-ready{transform:translateY(-1px);box-shadow:0 8px 18px #60b94b25}
+.benefits{padding:48px 6%}
+.vpp{max-width:1360px;margin:0 auto;padding:55px 6%;grid-template-columns:minmax(270px,.82fr) minmax(0,1.5fr);gap:clamp(28px,5vw,70px)}
+.network-art{width:100%;aspect-ratio:2.5/1;height:auto;min-height:170px;background-size:contain}
+.consult{padding:52px max(6%,calc((100% - var(--content))/2));grid-template-columns:minmax(280px,.82fr) minmax(0,1.5fr);gap:clamp(24px,4vw,54px)}
+.consult>div{min-width:0;padding:24px 0}.consult form{min-width:0}
+.form-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+.inquiry-form .wide{grid-column:1/-1}
+.inquiry-form input,.inquiry-form select,.inquiry-form textarea{width:100%;min-height:39px;font-size:12px}
+.inquiry-form textarea{resize:vertical}.inquiry-form .btn{min-height:43px}
+.faq{max-width:900px;padding:65px 7%}
+footer{padding-inline:max(6%,calc((100% - var(--content))/2))}
+:focus-visible{outline:3px solid #69c94e;outline-offset:3px}
+@media(max-width:1050px){
+ .hero{grid-template-columns:minmax(270px,.9fr) minmax(0,1.1fr);padding-inline:5%;gap:25px}
+ .intro-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-inline:5%}
+ .intro-photo{aspect-ratio:3/2}.state-panel{grid-column:1/-1}
+ .state-panel .availability-controls{max-width:560px}
+ .vpp{padding-inline:5%}.consult{padding-inline:5%}
+}
+@media(max-width:760px){
+ .site-header{padding-inline:5%}
+ .hero{grid-template-columns:1fr;padding:38px 6%;gap:22px}
+ .hero-copy{max-width:none}.hero-photo{width:100%;aspect-ratio:16/9;max-height:none}
+ .feature-band{padding:14px 5%;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature-band article{align-items:flex-start;gap:10px}
+ .feature-band h3{font-size:12px}.feature-band p{font-size:10px}
+ .intro-grid{grid-template-columns:1fr;padding:38px 6%;gap:22px}
+ .intro-photo{width:100%;aspect-ratio:16/9}.state-panel{grid-column:auto}
+ .benefits{padding:42px 6%}.steps{grid-template-columns:1fr;max-width:520px}
+ .steps article{min-height:0}
+ .vpp{grid-template-columns:1fr;padding:42px 6%;gap:20px}
+ .network-art{aspect-ratio:2.2/1;min-height:150px}
+ .consult{grid-template-columns:1fr;padding:40px 6%;gap:20px}
+ .consult>div{padding:0}.consult>div:before{left:-6vw;right:-6vw;width:auto;opacity:.2}
+ .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .faq{padding:48px 7%}.footer-top{align-items:flex-start}
+}
+@media(max-width:480px){
+ .hero h1{font-size:clamp(34px,9vw,42px)}
+ .hero-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .hero-points div{border:0;padding:0;min-width:0}
+ .feature-band{grid-template-columns:1fr}.feature-band article{align-items:center}
+ .availability-controls{grid-template-columns:1fr}
+ .form-grid{grid-template-columns:1fr}.inquiry-form .wide{grid-column:auto}
+ .network-art{aspect-ratio:1.7/1;min-height:135px}
+ .consult h2{font-size:29px}.faq summary{gap:16px;font-size:13px}
+}
